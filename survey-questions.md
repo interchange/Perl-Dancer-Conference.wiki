@@ -8,8 +8,6 @@
 
 5) Was the subject explained in sufficient detail? Definitely, Mostly, Somewhat, Not really, Not at all
 
-6) Would you like to see more talks like this in the future?
+6) Overall talk rating? Excellent, Good, OK, Not so good, Terrible
 
-7) Overall talk rating? Excellent, Good, OK, Not so good, Terrible
-
-8) Any other comments? textarea field
+7) Any other comments? textarea field
