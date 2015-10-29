@@ -2,9 +2,9 @@
 
 perhaps: Did you find the talk interesting?
 
-* Was the talk relevant? Very, Mostly, Somewhat, Not really, Not at all
+* Was the talk relevant?
 
-Did you find the talk relevant?
+Scrap this question since 1st Q is what we really want to know?
 
 * Did the speaker communicate well? Very, Mostly, Somewhat, Not really, Not at all
 
@@ -16,14 +16,24 @@ Did you find the talk relevant?
 
 Simpler: Was the subject explained in sufficient detail? Definitely, Mostly, Somewhat, Not really, Not at all
 
-* Would you like to see more talks like this in the future? Yes, No, Don't mind
+* Would you like to see more talks like this in the future?
 
-* What would you say the presentation could be improved? Other textarea
+* What would you say the presentation could be improved?
+
+Scrap this - replace with single comment field at end.
 
 * How was the speakers body language? Excellent, Good, OK, Not so good, Terrible
 
-* What was one particularly interesting part of the presentation? Other textarea
+Maybe we could drop this one?
 
-* Did the talk inspire you to learn more on the topic? Yes, No
+* What was one particularly interesting part of the presentation?
+
+Scrap - replaced be single comment field at end.
+
+* Did the talk inspire you to learn more on the topic?
+
+Scrap this since Q1 covers this enough (was it interesting).
 
 * Overall talk rating? Excellent, Good, OK, Not so good, Terrible
+
+* Any other comments? textarea field
