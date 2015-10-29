@@ -24,7 +24,7 @@ Scrap this - replace with single comment field at end.
 
 * How was the speakers body language? Excellent, Good, OK, Not so good, Terrible
 
-Maybe we could drop this one?
+Maybe we could drop this one since "Did the speaker communicate well" covers this well enough?
 
 * What was one particularly interesting part of the presentation?
 
