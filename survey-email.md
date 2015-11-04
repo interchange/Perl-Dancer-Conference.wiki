@@ -10,7 +10,7 @@ As well as improve the conference we would like to give honest feedback to our s
 Talk Surveys
 https://www.perl.dance/surveys/
 
-Thank you again for your time your feedback means a lot to us.  Finally a thank you to my team members Racke and Peter for the cool survey code.
+Thank you again for your time your feedback means a lot to us.  Finally a thank you to my team member Peter for the cool survey code.
 
 Warm Regards,
 
