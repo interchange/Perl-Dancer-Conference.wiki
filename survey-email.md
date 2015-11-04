@@ -14,11 +14,11 @@ Thank you again for your time your feedback means a lot to us.  Finally a thank 
 
 Warm Regards,
 
-Sam Batschelet
+Sam Batschelet<br>
 Perl Dancer Conference
 
 https://www.perl.dance
 
-Support The Perl Dancer Book!
+Support The Perl Dancer Book!<br>
 http://blog.sukria.net/2015/11/03/kickstarter-campaign-to-fund-the-first-perldancer-book/
 https://www.kickstarter.com/projects/1856511822/perldancer-book
